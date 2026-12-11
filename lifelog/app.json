@@ -2,19 +2,25 @@
   "expo": {
     "name": "Life Log",
     "slug": "lifelog",
+    "owner": "vivek1702",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
+    "backgroundColor": "#0f0f14",
     "android": {
+      "package": "com.vivek1702.lifelog",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
-      "package": "com.vivek1702.lifelog"
+      }
     },
-    "backgroundColor": "#0f0f14"
+    "extra": {
+      "eas": {
+        "projectId": "61cd6fb3-42ec-4153-a9ea-18a3db485379"
+      }
+    }
   }
 }
